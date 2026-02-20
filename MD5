@@ -1,11 +1,11 @@
-cef3eed451fb5f7e96a5691dabe5884c *DESCRIPTION
-18fb6abe94ecdce919d64e99e9375431 *NAMESPACE
-2e7f450e0402fd945e785803b7c8c679 *NEWS.md
+a5b5c2e727522cf6a3a90f71c101503e *DESCRIPTION
+cf6a3d2e2013c76eda21bf7d643c4292 *NAMESPACE
+a6582b67042fe77d2fdc02f1f021ca8d *NEWS.md
 40dfcfe1cc8f433a2b3f32306a26c597 *R/LAGOSNE-package.R
 1919c0bfada9018a9742d7c94239d9ec *R/compile.R
 9ade40dd50ae61124071d24942682d7f *R/coordinates.R
 06997e4848e876a30010fbd6a0177a59 *R/get.R
-248f5c49b50e90e15610082cf419a429 *R/info.R
+311eabe3fc1c0c3765e6e78aaab7b505 *R/info.R
 aa0b637a175e8b6bdb9d156b8dd034f0 *R/ingest.R
 783c79f86fe17d487521dad526cd236d *R/keywords.R
 cb9a80e97e1ce96789651d25e47da6dc *R/load.R
@@ -14,8 +14,8 @@ cb9a80e97e1ce96789651d25e47da6dc *R/load.R
 34daf9e5d3fab8725979d4a81ceabbe5 *R/utils.R
 c400d32f219b597574a1480ebde4c3a9 *R/zzz.R
 3f9c2fa9d9dd7067d5ce6d5221be27ea *README.md
-7080893e02c49cd296d4424b9be55069 *build/partial.rdb
-e0ce4365e8c53a7c16e51b49899a9b35 *build/vignette.rds
+76e123f5dcc8dee07678412adc0a2a84 *build/partial.rdb
+63b7d081c2621ace53ea7d809fba6e85 *build/vignette.rds
 7d3c0c4645d286ee306c93a49bb8f455 *inst/CITATION
 b1a7838b782fe5e8f615a517a94a8724 *inst/doc/lagosne_structure.html
 57f3fe295f5bdd7f393c34991b596b9c *inst/doc/lagosne_structure.html.asis
