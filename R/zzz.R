@@ -6,7 +6,7 @@
                 package = "LAGOSNE"), fields = c("Title", "Version", "Date")))
 
   gigascience_cite <-
-  "https://lagoslakes.org/how-to-cite-lagos-ne/"
+  "https://lagoslakes.org/faq"
 
   if(interactive()){
     packageStartupMessage(paste0("Welcome to the LAGOSNE R package. To cite LAGOSNE in publications see: \n ",

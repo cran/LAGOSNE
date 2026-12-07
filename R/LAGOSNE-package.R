@@ -907,3 +907,33 @@ NULL
 #' @docType data
 #' @keywords data
 NULL
+
+#' The contents of the XML EDI file for that last LAGOSNE release
+#'
+#' XML contents
+#'
+#' @name edi_100_4_xml
+#' @format XML
+#' @docType data
+#' @keywords data
+NULL
+
+#' The contents of the XML EDI file for that last LAGOSNE release
+#'
+#' XML contents
+#'
+#' @name edi_101_3_xml
+#' @format XML
+#' @docType data
+#' @keywords data
+NULL
+
+#' The contents of the XML EDI file for that last LAGOSNE release
+#'
+#' XML contents
+#'
+#' @name edi_99_5_xml
+#' @format XML
+#' @docType data
+#' @keywords data
+NULL

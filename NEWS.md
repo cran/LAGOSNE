@@ -1,3 +1,9 @@
+## LAGOSNE 2.1.0
+
+### MAINTENANCE CHANGES
+
+* Handle newly required authentication for EDI
+
 ## LAGOSNE 2.0.5
 
 ### MAINTENANCE CHANGES

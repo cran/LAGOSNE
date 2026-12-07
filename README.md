@@ -1,19 +1,15 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-[![Project Status: Active - The project has reached a stable, usable
-state and is being actively
-developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
-[![R-CMD-check](https://github.com/cont-limno/LAGOSNE/actions/workflows/R-CMD-check.yml/badge.svg)](https://github.com/cont-limno/LAGOSNE/actions/workflows/R-CMD-check.yml)
 [![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/LAGOSNE)](https://cran.r-project.org/package=LAGOSNE)
 [![CRAN RStudio mirror
 downloads](http://cranlogs.r-pkg.org/badges/LAGOSNE)](https://cran.r-project.org/package=LAGOSNE)
 
-[![NSF-1065786](https://img.shields.io/badge/NSF-1065786-blue.svg)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1065786)
-[![NSF-1638679](https://img.shields.io/badge/NSF-1638679-blue.svg)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1638679)
-[![NSF-1065649](https://img.shields.io/badge/NSF-1065649-blue.svg)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1065649)
-[![NSF-1065818](https://img.shields.io/badge/NSF-1065818-blue.svg)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1065818)
-[![NSF-1638554](https://img.shields.io/badge/NSF-1638554-blue.svg)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1638554)
+[![NSF-1065786](https://img.shields.io/badge/NSF-1065786-blue.svg)](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1065786)
+[![NSF-1638679](https://img.shields.io/badge/NSF-1638679-blue.svg)](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1638679)
+[![NSF-1065649](https://img.shields.io/badge/NSF-1065649-blue.svg)](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1065649)
+[![NSF-1065818](https://img.shields.io/badge/NSF-1065818-blue.svg)](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1065818)
+[![NSF-1638554](https://img.shields.io/badge/NSF-1638554-blue.svg)](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1638554)
 
 # LAGOSNE <img src="man/figures/logo.png" align="right" height=140/>
 
@@ -28,7 +24,7 @@ context (i.e., the land use, geologic, climatic, and hydrologic setting
 of lakes) for all lakes; and in situ measurements of lake water quality
 for a subset of the lakes from the past 3 decades for approximately
 2,600-12,000 lakes depending on the variable (see Soranno et al. 2017
-[below](https://github.com/cont-limno/LAGOSNE#references)).
+[below](https://codeberg.org/jsta/LAGOSNE#references)).
 
 ## Installation
 
@@ -36,9 +32,9 @@ for a subset of the lakes from the past 3 decades for approximately
 # install stable version from CRAN
 install.packages("LAGOSNE")
 
-# install development version from Github
-# install devtools if not found - install.packages("devtools")
-# devtools::install_github("cont-limno/LAGOSNE", dependencies = TRUE)
+# install development version from Codeberg
+# install.packages("pak")
+pak::pak("git::https://codeberg.org/jsta/LAGOSNE")
 ```
 
 ### Data
@@ -49,12 +45,11 @@ repository](https://portal.edirepository.org/nis/home.jsp). Files are
 stored in a temporary directory before being “compiled” to an `R` data
 format in the location specified by the `dest_folder` argument.
 Recommended setting is `lagos_path()`. Data only needs to be downloaded
-one time per version per machine. Each `LAGOSNE`
-[module](https://cont-limno.github.io/LAGOSNE/articles/lagosne_structure.html)
-has a unique version number. However, only the limno module has been
-dynamically updated. Therefore the `LAGOSNE` `R` package uses the limno
-module version number to check-out specific datasets. **The latest
-version of the `LAGOSNE` dataset is 1.087.3.**
+one time per version per machine. Each `LAGOSNE` module has a unique
+version number. However, only the limno module has been dynamically
+updated. Therefore the `LAGOSNE` `R` package uses the limno module
+version number to check-out specific datasets. **The latest version of
+the `LAGOSNE` dataset is 1.087.3.**
 
 ``` r
 library(LAGOSNE)
@@ -141,17 +136,17 @@ lake_info(name = "Pine Lake", state = "Iowa")
 help.search("datasets", package = "LAGOSNE")
 ```
 
-| Package | Topic                | Title                                                         |
-|:--------|:---------------------|:--------------------------------------------------------------|
-| LAGOSNE | chag                 | Climate, Hydrology, Atmospheric, and Geologic (CHAG) Datasets |
-| LAGOSNE | classifications      | LAGOSNE Spatial Classifications Metadata                      |
-| LAGOSNE | conn                 | Connectivity Datasets                                         |
-| LAGOSNE | epi_nutr             | Epilimnion Water Quality Data                                 |
-| LAGOSNE | lagos_source_program | LAGOSNE sources                                               |
-| LAGOSNE | lagoslakes           | Lake Geospatial Metadata                                      |
-| LAGOSNE | lakes_limno          | Metadata for Lakes with Water Quality                         |
-| LAGOSNE | locus                | Metadata for all lakes \> 1ha                                 |
-| LAGOSNE | lulc                 | Land Use Land Cover (LULC) Data Frames                        |
+| Package | Topic | Title |
+|:---|:---|:---|
+| LAGOSNE | chag | Climate, Hydrology, Atmospheric, and Geologic (CHAG) Datasets |
+| LAGOSNE | classifications | LAGOSNE Spatial Classifications Metadata |
+| LAGOSNE | conn | Connectivity Datasets |
+| LAGOSNE | epi_nutr | Epilimnion Water Quality Data |
+| LAGOSNE | lagos_source_program | LAGOSNE sources |
+| LAGOSNE | lagoslakes | Lake Geospatial Metadata |
+| LAGOSNE | lakes_limno | Metadata for Lakes with Water Quality |
+| LAGOSNE | locus | Metadata for all lakes \> 1ha |
+| LAGOSNE | lulc | Land Use Land Cover (LULC) Data Frames |
 
 ### Select data
 
@@ -227,9 +222,8 @@ LAGOS-NE run the following command where `ref` is set to the desired
 version (in the example, it is version 1.087.1):
 
 ``` r
-# install devtools if not found
-# install.packages("devtools")
-devtools::install_github("cont-limno/LAGOSNE", ref = "v1.087.1")
+# install.packages("pak")
+pak::pak("git::https://codeberg.org/jsta/LAGOSNE")
 ```
 
 ## References
@@ -260,7 +254,8 @@ Multi-scaled Geospatial and Temporal Database. R package version 1.1.0.
 Soranno P, Cheruvelil K. 2017. LAGOS-NE-LOCUS v1.01: a module for
 LAGOS-NE, a multi-scaled geospatial and temporal database of lake
 ecological context and water quality for thousands of U.S. Lakes:
-1925–2013. Environmental Data Initiative. <https://doi.org/10.6073/PASTA/0C23A789232AB4F92107E26F70A7D8EF>
+1925–2013. Environmental Data Initiative.
+<https://doi.org/10.6073/PASTA/0C23A789232AB4F92107E26F70A7D8EF>
 
 Soranno P, Cheruvelil K. 2019. LAGOS-NE-LIMNO v1.087.3: a module for
 LAGOS-NE, a multi-scaled geospatial and temporal database of lake

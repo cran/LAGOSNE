@@ -19,18 +19,24 @@ importFrom(dplyr,filter)
 importFrom(magrittr,"%>%")
 importFrom(memoise,memoise)
 importFrom(progress,progress_bar)
-importFrom(qs2,qs_read)
-importFrom(qs2,qs_save)
+importFrom(qs2,
+  qs_read,
+  qs_save
+)
 importFrom(rappdirs,user_data_dir)
 importFrom(rlang,.data)
 importFrom(sf,st_as_sf)
 importFrom(stats,setNames)
 importFrom(tibble,enframe)
 importFrom(tidyr,unnest)
-importFrom(utils,adist)
-importFrom(utils,download.file)
-importFrom(utils,read.csv)
-importFrom(utils,read.table)
-importFrom(xml2,read_xml)
-importFrom(xml2,xml_find_all)
-importFrom(xml2,xml_text)
+importFrom(utils,
+  adist,
+  download.file,
+  read.csv,
+  read.table
+)
+importFrom(xml2,
+  read_xml,
+  xml_find_all,
+  xml_text
+)

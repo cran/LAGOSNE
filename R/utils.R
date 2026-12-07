@@ -108,6 +108,12 @@ info_table <- function(lg) {
 #' @importFrom curl curl_download
 get_if_not_exists <- function(url, destfile, overwrite) {
   if (!file.exists(destfile) | overwrite) {
+    key_edi <- Sys.getenv(c("EDI_KEY"))
+    if (nchar(key_edi) < 1) {
+	stop("Must set an environment variable 'EDI_KEY' to download data.")
+    }
+    url <- paste0(url, "?key=", key_edi)
+
     curl::curl_download(url, destfile)
   } else {
     message(paste0("A local copy of ", url, " already exists on disk"))
@@ -224,7 +230,18 @@ query_column_keywords <- function(dt, table_name, keyword_string) {
 
 #' @importFrom xml2 read_xml xml_find_all xml_text
 get_lagos_module <- function(pasta_url, folder_name, overwrite) {
-  xml_files <- xml2::xml_find_all(xml2::read_xml(pasta_url), ".//dataTable")
+  # data(edi_100_4_xml, package = "LAGOSNE")
+  # data(edi_101_3_xml, package = "LAGOSNE")
+  # data(edi_99_5_xml, package = "LAGOSNE")
+
+  xml_src <- get(paste0(
+		stringr::str_replace_all(
+		 stringr::str_extract(
+		      pasta_url,
+		      "edi\\.\\d{2,3}\\.\\d{1}"), "\\.", "_"),
+		       "_xml"))
+
+  xml_files <- xml2::xml_find_all(xml2::read_xml(xml_src), ".//dataTable")
   files <- xml2::xml_text(xml2::xml_find_all(xml_files, ".//url"))
   file_names <- xml2::xml_text(xml2::xml_find_all(xml_files, ".//objectName"))
 
